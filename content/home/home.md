@@ -37,7 +37,7 @@ schema = '''
 {{< showcase-section
     title="Rebecca Keener"
     subtitle="Research faculty in Biomedical Engineering at Johns Hopkins University"
-    description="I develop statistical and machine learning methods to understand the genetics of complex traits and aging, from telomere biology to precision medicine.<br/><br/>Email: rkeener [at] jhmi.edu"
+    description="I develop statistical and machine learning methods to understand the genetics of complex traits with applications in aging and precision medicine.<br/><br/>Email: rkeener [at] jhmi.edu"
     imgSrc="images/showcase/headshot.jpg"
     imgScale="0.5"
     imgShape="circle"

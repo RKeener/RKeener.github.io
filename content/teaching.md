@@ -6,7 +6,7 @@ draft = false
 
 I design courses that teach students to reason with data and to communicate science clearly. Two courses I created are described below.
 
-## Concepts in Computational Biology (BIOL 454)
+## Concepts in Computational Biology
 
 *Morgan State University · undergraduate · 4 credits*
 
@@ -25,7 +25,7 @@ Lectures and computer laboratory exercises introduce the core ideas and skills o
 
 ## Science in Hollywood: Fact or Fiction
 
-*Johns Hopkins University (AS.020.301) · undergraduate intersession · 1 credit*
+*Johns Hopkins University · undergraduate intersession · 1 credit*
 
 Designed and led as a PhD candidate, this short course pairs the fantasy of cinema with the realism of modern science. Movies often borrow scientific explanations to make a plot credible. Sometimes these are simplified versions of real research, and sometimes the science is stretched until it becomes comedy. Students use film clips as a starting point to learn cell biology and genetics, and to think about how film shapes public understanding of science.
 

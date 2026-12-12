@@ -145,6 +145,8 @@ enableRobotsTXT = true
     URL = "js/sticky-header.js"
   [[params.plugins.js]]
     URL = "js/library/fontfaceobserver.js"
+  [[params.plugins.js]]
+    URL = "js/site-tweaks.js"
 
   [[params.plugins.scss]]
     URL = "scss/adritian.scss"
@@ -160,3 +162,9 @@ enableRobotsTXT = true
   showRecentPosts = true
   recentPostCount = 5
   listStyle = "summary"
+
+## Accent ("highlight") color: used for links, buttons, tags, and focus rings.
+## "dark" is a lighter shade of the same blue so text stays readable in dark mode.
+[params.primaryColor]
+  light = "#0c6faa"
+  dark = "#4ab3f2"
