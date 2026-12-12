@@ -1,0 +1,3 @@
+# Text shown in the header logo (overrides the theme's defaults)
+logo_text1: "Rebecca"
+logo_text2: "Keener"
