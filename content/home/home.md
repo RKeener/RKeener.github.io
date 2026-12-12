@@ -62,6 +62,9 @@ schema = '''
 {{< about-section
     title="About me"
     content="<p>I am research faculty in the Department of Biomedical Engineering at Johns Hopkins University. My work focuses on genomic and molecular biology approaches to understanding complex traits and the process of aging.</p><p>In my early work, I used model organisms to identify genetic and molecular mechanisms of telomere length regulation. As I moved into computational genomics, I applied my telomere biology expertise to a meta-analysis of telomere length GWAS and experimentally validated two novel genes in human telomere length regulation.</p><p>A key focus of my research is developing statistical and machine learning methods that integrate multimodal data types to understand the genetics of complex traits. In ongoing work, we are developing a new approach to subtyping frailty, another aging phenotype, that combines longitudinal data modeling with phenotyping and molecular signal data. We hope to bridge the gap between genetics research and precision medicine in the clinic.</p>"
+    imgSrc="images/about/ashg-2026-poster.jpg"
+    imgScale="0.5"
+    v_align="center"
 >}}
 
 ## Featured publications

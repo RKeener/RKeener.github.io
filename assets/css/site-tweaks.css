@@ -2,3 +2,11 @@
 .breadcrumb-icon {
   display: none !important;
 }
+
+/* About section: show the photo to the left of the text (on phones it sits above the text). */
+#about .row > :has(img) {
+  order: -1;
+}
+#about img {
+  border-radius: 0.5rem;
+}
