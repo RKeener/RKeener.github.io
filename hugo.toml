@@ -4,7 +4,7 @@
 # ---------------------------------------------------------------
 baseURL = "https://rkeener.github.io/"
 locale = "en"
-title = "Rebecca Keener"
+title = "Rebecca Keener, PhD"
 copyright = "© Rebecca Keener. Built with the <a href='https://github.com/zetxek/adritian-free-hugo-theme'>Adritian</a> Hugo theme."
 enableRobotsTXT = true
 
@@ -50,7 +50,7 @@ enableRobotsTXT = true
     target = "assets/js/vendor/bootstrap.bundle.min.js"
 
 [params]
-  title = "Rebecca Keener"
+  title = "Rebecca Keener, PhD"
   description = "Rebecca Keener is research faculty in Biomedical Engineering at Johns Hopkins University, studying the genetics of complex traits and aging, including telomere biology, computational genomics, and machine learning methods."
   copyright = "© Rebecca Keener. Built with the <a href='https://github.com/zetxek/adritian-free-hugo-theme'>Adritian</a> Hugo theme."
   sections = ["showcase", "about"]
@@ -90,7 +90,7 @@ enableRobotsTXT = true
     locale = "en"
     direction = "ltr"
     label = "English"
-    title = "Rebecca Keener"
+    title = "Rebecca Keener, PhD"
     weight = 0
 
     [languages.en.menus]
