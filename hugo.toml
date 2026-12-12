@@ -138,6 +138,8 @@ enableRobotsTXT = true
     URL = "css/custom.css"
   [[params.plugins.css]]
     URL = "css/adritian-icons.css"
+  [[params.plugins.css]]
+    URL = "css/site-tweaks.css"
 
   [[params.plugins.js]]
     URL = "js/rad-animations.js"
@@ -145,8 +147,6 @@ enableRobotsTXT = true
     URL = "js/sticky-header.js"
   [[params.plugins.js]]
     URL = "js/library/fontfaceobserver.js"
-  [[params.plugins.js]]
-    URL = "js/site-tweaks.js"
 
   [[params.plugins.scss]]
     URL = "scss/adritian.scss"

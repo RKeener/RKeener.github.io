@@ -1,0 +1,4 @@
+/* Hide the house emoji in the breadcrumb trail (it is decorative: aria-hidden). */
+.breadcrumb-icon {
+  display: none !important;
+}
